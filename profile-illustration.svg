@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title description">
+  <title id="title">Abstract portrait illustration</title>
+  <desc id="description">An abstract portrait illustration framed by a gold star and indigo geometry.</desc>
+  <rect width="220" height="220" fill="#1a103c"/>
+  <circle cx="110" cy="110" r="87" fill="none" stroke="#c724b1" stroke-width="2" opacity=".65"/>
+  <path d="m110 20 7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="#f5c518"/>
+  <circle cx="110" cy="91" r="35" fill="#8a2be2"/>
+  <path d="M42 193c4-43 30-67 68-67s64 24 68 67" fill="#8a2be2"/>
+  <path d="M58 187c9-30 27-44 52-44s43 14 52 44" fill="#c724b1" opacity=".72"/>
+</svg>
