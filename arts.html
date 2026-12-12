@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Visit Aysu Dunyamali's interactive art exhibition and rate seven sketchbook pieces."
+    >
+    <title>My Arts | Aysu Dunyamali</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-brand" href="index.html"><span class="star-mark" aria-hidden="true">✦</span> Aysu Dunyamali</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" data-page="index.html">Home</a>
+        <a href="about.html" data-page="about.html">About</a>
+        <a href="projects.html" data-page="projects.html">Projects</a>
+        <a href="arts.html" data-page="arts.html">My Arts</a>
+        <button class="time-stop-button" type="button" data-time-stop aria-pressed="false">⏸ Time Stop</button>
+      </nav>
+    </header>
+
+    <main class="content-page arts-page">
+      <header class="page-heading">
+        <p class="eyebrow">A small collection of things I’ve made</p>
+        <h1>My Arts</h1>
+        <p class="page-intro">Welcome to my sketchbook exhibition. Choose a piece, explore it up close, and leave a star rating.</p>
+      </header>
+
+      <section class="exhibition-section" aria-labelledby="exhibition-heading">
+        <header class="about-section-heading">
+          <p class="eyebrow">Seven pieces · one rotating spotlight</p>
+          <h2 id="exhibition-heading">Exhibition Spotlight Stage</h2>
+          <p>Use the arrows, keyboard, or thumbnails to move through the collection.</p>
+        </header>
+
+        <section
+          class="exhibition-stage panel-frame"
+          data-exhibition-stage
+          tabindex="0"
+          aria-label="Exhibition stage. Use the left and right arrow keys to change artwork."
+        >
+          <div class="exhibition-frame-shell">
+            <div class="exhibition-frame">
+              <div class="exhibition-mat">
+                <button
+                  class="exhibition-artwork"
+                  type="button"
+                  data-artwork-open
+                  data-art-index="0"
+                  aria-label="Open Piece I — Quiet Gaze in the full-screen viewer"
+                >
+                  <img
+                    class="exhibition-image"
+                    src="images/art1.jpeg"
+                    alt="Piece I — Quiet Gaze"
+                    data-stage-image
+                  >
+                </button>
+              </div>
+            </div>
+            <span class="spotlight-glow" aria-hidden="true"></span>
+          </div>
+
+          <div class="exhibition-details">
+            <p class="eyebrow">Now in the spotlight</p>
+            <p class="exhibition-counter" data-piece-counter>01 / 07</p>
+            <h2 data-piece-title>Piece I — Quiet Gaze</h2>
+            <p class="exhibition-hint">Select the framed artwork to view the uncropped image.</p>
+            <div class="exhibition-controls" aria-label="Exhibition navigation">
+              <button class="exhibition-nav-button" type="button" data-art-previous aria-label="Previous artwork">Previous ◀</button>
+              <button class="exhibition-nav-button" type="button" data-art-next aria-label="Next artwork">Next ▶</button>
+            </div>
+          </div>
+          <span class="menacing-sfx" aria-hidden="true"><img src="sfx-clean.png" alt=""></span>
+        </section>
+
+        <section class="exhibition-rating panel-frame" aria-labelledby="rating-heading">
+          <div class="rating-heading">
+            <p class="eyebrow">Visitor rating</p>
+            <h2 id="rating-heading">Rate this artwork</h2>
+            <p>Sample baseline scores are shown; your rating is saved in this browser.</p>
+          </div>
+          <div class="main-rating-widget" data-main-rating></div>
+          <p class="rating-storage-status" data-rating-storage-status role="status" aria-live="polite" hidden></p>
+          <span class="menacing-sfx" aria-hidden="true"><img src="sfx-clean.png" alt=""></span>
+        </section>
+
+        <section class="art-thumbnail-section" aria-labelledby="thumbnail-heading">
+          <header class="about-section-heading">
+            <p class="eyebrow">Pick your next stop</p>
+            <h2 id="thumbnail-heading">The collection</h2>
+            <p>Choose a thumbnail to bring that piece to the spotlight. Each piece has its own rating.</p>
+          </header>
+          <div class="art-thumbnail-strip" data-art-thumbnails aria-label="Artwork thumbnails"></div>
+        </section>
+      </section>
+
+      <dialog class="art-lightbox" data-art-lightbox aria-labelledby="art-lightbox-caption">
+        <div class="art-lightbox-content">
+          <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close artwork viewer">✕</button>
+          <button class="lightbox-nav lightbox-prev" type="button" data-lightbox-prev aria-label="Previous artwork">‹</button>
+          <figure class="art-lightbox-figure">
+            <img class="art-lightbox-image" data-lightbox-image alt="">
+            <figcaption class="art-lightbox-caption" id="art-lightbox-caption" data-lightbox-caption aria-live="polite"></figcaption>
+          </figure>
+          <button class="lightbox-nav lightbox-next" type="button" data-lightbox-next aria-label="Next artwork">›</button>
+        </div>
+      </dialog>
+    </main>
+
+    <footer class="site-footer">
+      <p>Made with curiosity in Baku, Azerbaijan.</p>
+      <span class="continued-badge">TO BE CONTINUED <span aria-hidden="true">➜</span></span>
+    </footer>
+    <div class="time-stop-toast" data-time-stop-toast role="status" aria-live="polite" hidden>Time has stopped...</div>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

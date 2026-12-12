@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Meet Aysu Dunyamali, an ADA University IT student exploring software, robotics, digital logic, and creative editing."
+    >
+    <title>Home | Aysu Dunyamali</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-brand" href="index.html"><span class="star-mark" aria-hidden="true">✦</span> Aysu Dunyamali</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" data-page="index.html">Home</a>
+        <a href="about.html" data-page="about.html">About</a>
+        <a href="projects.html" data-page="projects.html">Projects</a>
+        <a href="arts.html" data-page="arts.html">My Arts</a>
+        <button class="time-stop-button" type="button" data-time-stop aria-pressed="false">⏸ Time Stop</button>
+      </nav>
+    </header>
+
+    <main class="home">
+      <section class="profile-card panel-frame" aria-labelledby="profile-name">
+        <div class="hero-avatar-stage">
+          <img src="guardian-clean.png" alt="" class="stand-aura" aria-hidden="true">
+          <div class="profile-photo-frame">
+            <img
+              class="profile-photo"
+              src="me.jpg"
+              alt="Aysu Dunyamali"
+              width="220"
+              height="220"
+            >
+          </div>
+        </div>
+        <div class="profile-copy">
+          <p class="eyebrow">ADA University · Baku, Azerbaijan</p>
+          <h1 id="profile-name" class="hero-logo-heading"><img src="title-logo-clean.png" alt="Aysu Dunyamali" class="hero-title-logo"></h1>
+          <p class="profile-summary">
+            I study IT and love figuring out how software, circuits, and robots
+            work. I also draw, make things by hand, and edit short videos.
+          </p>
+          <p class="hero-note">Learning by building. Always moving forward.</p>
+          <a class="text-link" href="about.html">Get to know me <span aria-hidden="true">↗</span></a>
+        </div>
+        <span class="menacing-sfx" aria-hidden="true"><img src="sfx-clean.png" alt=""></span>
+        <span class="hero-watermark" aria-hidden="true">ゴゴゴゴ</span>
+      </section>
+
+      <section class="home-details" aria-label="Highlights">
+        <article class="highlight-card panel-frame">
+          <p class="eyebrow">What I’m exploring</p>
+          <h2>Curiosity, with a circuit diagram.</h2>
+          <p>
+            I’m learning <strong>programming and algorithms</strong>, then
+            testing ideas with digital logic and robotics.
+          </p>
+          <span class="menacing-sfx" aria-hidden="true"><img src="sfx-clean.png" alt=""></span>
+        </article>
+        <article class="highlight-card panel-frame">
+          <p class="eyebrow">Outside the code</p>
+          <h2>Play, edit, experiment.</h2>
+          <p>
+            Chess is my casual strategy break. I also turn favorite anime
+            moments and project demos into quick <strong class="accent-magenta">video edits</strong>.
+          </p>
+          <span class="menacing-sfx" aria-hidden="true"><img src="sfx-clean.png" alt=""></span>
+        </article>
+      </section>
+
+      <section class="star-challenge panel-frame" aria-labelledby="star-challenge-heading">
+        <div class="mini-game-heading">
+          <p class="eyebrow">Circuit &amp; Star Challenge</p>
+          <h2 id="star-challenge-heading">Catch the Gold Star</h2>
+          <p>Catch as many stars as you can before the 15-second timer ends.</p>
+        </div>
+
+        <div class="mini-game-stats" aria-label="Game statistics">
+          <p>Score <strong id="star-score">0</strong></p>
+          <p>High score <strong id="star-high-score">0</strong></p>
+          <p>Time <strong><span id="star-timer">15</span>s</strong></p>
+          <p>Rank <strong id="star-rank">—</strong></p>
+        </div>
+
+        <div class="star-arena" id="star-arena" aria-label="Star catching game arena">
+          <p id="star-game-instructions">Press Start game, then catch the moving star.</p>
+          <button class="gold-star" id="gold-star" type="button" aria-label="Catch the gold star" hidden>
+            <img src="star-clean.png" alt="Gold Star" class="game-star-img">
+          </button>
+        </div>
+        <p class="star-victory-banner" id="star-victory-banner" aria-live="polite" hidden>YARE YARE DAZE</p>
+
+        <div class="mini-game-controls">
+          <button class="game-start-button" id="star-game-start" type="button">Start game</button>
+          <p id="star-game-message" role="status" aria-live="polite">Ready when you are.</p>
+        </div>
+        <span class="menacing-sfx" aria-hidden="true"><img src="sfx-clean.png" alt=""></span>
+      </section>
+
+      <section class="skill-section panel-frame" aria-labelledby="skill-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Stand stats · toolkit</p>
+          <h2 id="skill-heading">A toolkit in progress</h2>
+          <p>Different modes of making, learning, and solving.</p>
+        </div>
+        <div class="skill-radar" aria-label="Technical skills grouped by focus">
+          <article class="skill-node">
+            <span class="node-index">01</span>
+            <h3>Code &amp; web</h3>
+            <p>Python · JavaScript · HTML5 · CSS3</p>
+            <span class="menacing-sfx" aria-hidden="true"><img src="sfx-clean.png" alt=""></span>
+          </article>
+          <article class="skill-node">
+            <span class="node-index">02</span>
+            <h3>Logic &amp; systems</h3>
+            <p>Algorithm design · Digital logic circuits</p>
+            <span class="menacing-sfx" aria-hidden="true"><img src="sfx-clean.png" alt=""></span>
+          </article>
+          <article class="skill-node">
+            <span class="node-index">03</span>
+            <h3>Build &amp; analyze</h3>
+            <p>LEGO robotics · Excel data analysis · Git &amp; GitHub</p>
+            <span class="menacing-sfx" aria-hidden="true"><img src="sfx-clean.png" alt=""></span>
+          </article>
+        </div>
+        <span class="menacing-sfx" aria-hidden="true"><img src="sfx-clean.png" alt=""></span>
+      </section>
+
+      <section class="contact-section" aria-labelledby="contact-heading">
+        <header class="contact-heading">
+          <p class="eyebrow">Find me online</p>
+          <h2 id="contact-heading">Connect &amp; Summon</h2>
+          <p>DMs, edits, or collabs — pick a portal.</p>
+        </header>
+        <div class="contact-grid">
+          <a
+            class="contact-card contact-card--instagram panel-frame"
+            href="https://instagram.com/yeopshwies"
+            target="_blank"
+            rel="noopener"
+            aria-label="Instagram @yeopshwies (opens in a new tab)"
+          >
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+              <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"></rect>
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"></circle>
+              <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"></circle>
+            </svg>
+            <span class="contact-copy">
+              <h3 class="contact-platform">Instagram</h3>
+              <span class="contact-handle">@yeopshwies</span>
+            </span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+            <span class="menacing-sfx" aria-hidden="true"><img src="sfx-clean.png" alt=""></span>
+          </a>
+
+          <a
+            class="contact-card contact-card--tiktok panel-frame"
+            href="https://www.tiktok.com/@starriewss"
+            target="_blank"
+            rel="noopener"
+            aria-label="TikTok @starriewss (opens in a new tab)"
+          >
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+              <path d="M14 3v11.2a4.2 4.2 0 1 1-3.2-4.1" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+              <path d="M14 3c.4 2.8 2.2 4.5 5 4.8V11c-2.1-.1-3.8-.9-5-2.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <span class="contact-copy">
+              <h3 class="contact-platform">TikTok</h3>
+              <span class="contact-handle">@starriewss</span>
+            </span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+            <span class="menacing-sfx" aria-hidden="true"><img src="sfx-clean.png" alt=""></span>
+          </a>
+
+          <article class="contact-card contact-card--gmail panel-frame">
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+              <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"></rect>
+              <path d="m4 7 8 6 8-6M4 9l5.2 4M20 9l-5.2 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <span class="contact-copy">
+              <h3 class="contact-platform">Gmail</h3>
+              <a class="contact-handle" href="mailto:aysudunyamali123@gmail.com">aysudunyamali123@gmail.com</a>
+            </span>
+            <button class="copy-email-button" type="button" data-copy-email="aysudunyamali123@gmail.com" aria-live="polite">Copy</button>
+            <span class="menacing-sfx" aria-hidden="true"><img src="sfx-clean.png" alt=""></span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Made with curiosity in Baku, Azerbaijan.</p>
+      <span class="continued-badge">TO BE CONTINUED <span aria-hidden="true">➜</span></span>
+    </footer>
+    <div class="time-stop-toast" data-time-stop-toast role="status" aria-live="polite" hidden>Time has stopped...</div>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
