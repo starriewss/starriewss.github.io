@@ -1,11 +1,11 @@
 const EXHIBITION_ARTWORKS = [
-  { id: "art1", src: "images/art1.jpeg", title: "Piece I — Quiet Gaze", rating: 4.8, votes: 32 },
-  { id: "art2", src: "images/art2.jpeg", title: "Piece II — Shadow & Ink", rating: 4.9, votes: 28 },
-  { id: "art3", src: "images/art3.jpeg", title: "Piece III — Stand Resolve", rating: 5.0, votes: 41 },
-  { id: "art4", src: "images/art4.jpeg", title: "Piece IV — Menacing Aura", rating: 4.8, votes: 26 },
-  { id: "art5", src: "images/art5.jpeg", title: "Piece V — Rivals in Ink", rating: 4.9, votes: 31 },
-  { id: "art6", src: "images/art6.jpeg", title: "Piece VI — Framed Portrait", rating: 4.9, votes: 24 },
-  { id: "art7", src: "images/art7.jpeg", title: "Piece VII — Bearded Study", rating: 4.8, votes: 29 },
+  { id: "art1", src: "art1.jpeg", title: "Piece I — Quiet Gaze", rating: 4.8, votes: 32 },
+  { id: "art2", src: "art2.jpeg", title: "Piece II — Shadow & Ink", rating: 4.9, votes: 28 },
+  { id: "art3", src: "art3.jpeg", title: "Piece III — Stand Resolve", rating: 5.0, votes: 41 },
+  { id: "art4", src: "art4.jpeg", title: "Piece IV — Menacing Aura", rating: 4.8, votes: 26 },
+  { id: "art5", src: "art5.jpeg", title: "Piece V — Rivals in Ink", rating: 4.9, votes: 31 },
+  { id: "art6", src: "art6.jpeg", title: "Piece VI — Framed Portrait", rating: 4.9, votes: 24 },
+  { id: "art7", src: "art7.jpeg", title: "Piece VII — Bearded Study", rating: 4.8, votes: 29 },
 ];
 
 const ART_RATINGS_STORAGE_KEY = "aysu-art-exhibition-ratings-v1";

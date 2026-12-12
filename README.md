@@ -16,22 +16,20 @@ JavaScript, with a dramatic indigo, violet, and gold visual theme.
 ├── guardian.jpg
 ├── guardian-clean.png
 ├── title-logo-clean.png
+├── me.png.jpeg
 ├── freeze.wav
 ├── starr.jpg
 ├── star-clean.png
 ├── sfx.png.jpg
 ├── sfx-clean.png
-├── css/
-│   └── style.css
-├── js/
-│   └── main.js
-└── images/
-    ├── art1.jpeg through art7.jpeg
-    ├── profile-illustration.svg
-    ├── title-logo.png
-    ├── project1-circuit.jpg
-    ├── project2-hour-of-code.jpg
-    └── project3-robot.jpg
+├── style.css
+├── main.js
+├── art1.jpeg through art7.jpeg
+├── profile-illustration.svg
+├── title-logo.png
+├── project1-circuit.jpg
+├── project2-hour-of-code.jpg
+└── project3-robot.jpg
 ```
 
 ## Run locally
