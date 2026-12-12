@@ -147,15 +147,17 @@ button:focus-visible {
 }
 
 html {
-  transition: filter 160ms ease;
+  transition: filter 0.35s ease;
 }
 
 html.time-stopped {
-  filter: hue-rotate(140deg) contrast(1.2);
+  filter: invert(1) hue-rotate(180deg);
 }
 
-html.time-stopped .menacing-sfx {
-  animation-play-state: paused;
+html.time-stopped *,
+html.time-stopped *::before,
+html.time-stopped *::after {
+  animation-play-state: paused !important;
 }
 
 .time-stop-toast {
@@ -177,6 +179,29 @@ html.time-stopped .menacing-sfx {
 
 html.time-stopped .time-stop-toast {
   visibility: visible;
+}
+
+html.time-stopped .time-stop-button,
+html.time-stopped .time-stop-toast {
+  animation: time-stop-pulse 1.2s ease-in-out infinite;
+  animation-play-state: running !important;
+}
+
+html.time-stopped .time-stop-button:disabled {
+  cursor: wait;
+}
+
+@keyframes time-stop-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0.5rem rgb(245 197 24 / 25%);
+    transform: scale(1);
+  }
+
+  50% {
+    box-shadow: 0 0 1.1rem rgb(245 197 24 / 55%);
+    transform: scale(1.025);
+  }
 }
 
 .star-challenge {
@@ -2723,5 +2748,132 @@ main strong {
   .art-thumbnail:hover,
   .rating-star:hover {
     transform: none;
+  }
+}
+
+@media (max-width: 640px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  body {
+    min-width: 0;
+  }
+
+  .site-header,
+  .site-footer {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .site-header {
+    position: relative;
+    z-index: 50;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .site-nav {
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  .site-nav a,
+  .site-nav .time-stop-button {
+    padding: 0.4rem 0.55rem;
+    font-size: 0.84rem;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .site-nav .time-stop-button {
+    margin: 0;
+  }
+
+  .site-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .home,
+  .content-page {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 1rem;
+  }
+
+  img,
+  svg,
+  .panel-frame,
+  .project-card,
+  .contact-card {
+    max-width: 100%;
+  }
+
+  .profile-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    padding: 4rem 1rem 1rem;
+  }
+
+  .hero-avatar-stage {
+    width: min(190px, 58vw);
+    margin-top: 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .profile-photo-frame {
+    width: 100%;
+    max-width: 190px;
+  }
+
+  .stand-aura {
+    top: -5.5rem;
+    left: -1rem;
+    width: min(210px, 64vw);
+    max-width: 100%;
+  }
+
+  .profile-copy {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hero-title-logo {
+    width: 100%;
+    max-width: 100%;
+    margin: -0.5rem 0 0.75rem;
+  }
+
+  .panel-frame,
+  .interest-card,
+  .project-card,
+  .contact-card {
+    min-width: 0;
+  }
+
+  .game-progress {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+
+  .game-progress progress {
+    grid-row: auto;
+    grid-column: auto;
+  }
+
+  .mini-game-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-card,
+  .contact-handle {
+    overflow-wrap: anywhere;
   }
 }

@@ -165,27 +165,68 @@ function initializeTimeStop() {
   audio.preload = "auto";
   audio.volume = 1;
   audio.muted = false;
+  const duration = 6500;
+  const root = document.documentElement;
+  const buttonLabel = button.textContent.trim();
+  let isActive = false;
   let resumeTimeout;
+  let countdownInterval;
+
+  const updateTimeStopStatus = (secondsRemaining, audioError = "") => {
+    button.textContent = `▶ Time Stopped (${secondsRemaining}s)...`;
+    toast.textContent = `Time has stopped... ${secondsRemaining}s remaining.${audioError}`;
+  };
+
+  const finishTimeStop = () => {
+    isActive = false;
+    window.clearTimeout(resumeTimeout);
+    window.clearInterval(countdownInterval);
+    root.classList.remove("time-stopped");
+    toast.hidden = true;
+    button.disabled = false;
+    button.textContent = buttonLabel;
+    button.setAttribute("aria-pressed", "false");
+    audio.pause();
+  };
 
   button.addEventListener("click", () => {
-    audio.currentTime = 0;
-    audio.play().catch((error) => {
-      if (error.name !== "NotAllowedError") {
-        console.warn("Time Stop audio could not be played.", error);
-      }
-    });
+    if (isActive) {
+      return;
+    }
 
-    const root = document.documentElement;
+    isActive = true;
+    const startedAt = Date.now();
+    let audioError = "";
+    let lastSecondsRemaining = 6;
+
+    button.disabled = true;
+    button.setAttribute("aria-pressed", "true");
+    audio.currentTime = 0;
     root.classList.add("time-stopped");
     toast.hidden = false;
-    button.setAttribute("aria-pressed", "true");
+    updateTimeStopStatus(lastSecondsRemaining);
 
-    window.clearTimeout(resumeTimeout);
-    resumeTimeout = window.setTimeout(() => {
-      root.classList.remove("time-stopped");
-      toast.hidden = true;
-      button.setAttribute("aria-pressed", "false");
-    }, 2500);
+    audio.play().catch((error) => {
+      if (!isActive) {
+        return;
+      }
+
+      audioError = " The sound could not be played.";
+      console.warn("Time Stop audio could not be played.", error);
+      updateTimeStopStatus(lastSecondsRemaining, audioError);
+    });
+
+    countdownInterval = window.setInterval(() => {
+      const elapsed = Date.now() - startedAt;
+      const secondsRemaining = Math.max(1, Math.floor((duration - elapsed) / 1000));
+
+      if (secondsRemaining !== lastSecondsRemaining) {
+        lastSecondsRemaining = secondsRemaining;
+        updateTimeStopStatus(secondsRemaining, audioError);
+      }
+    }, 1000);
+
+    resumeTimeout = window.setTimeout(finishTimeStop, duration);
   });
 }
 
